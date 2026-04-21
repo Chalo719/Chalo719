@@ -79,3 +79,7 @@ SPA для поиска наставников, обмена компетенц�
 **Мой вклад:** UI-компоненты, адаптив, рефакторинг, багфиксинг.  
 **Стек:** HTML, SCSS, TypeScript, React, Redux, Vite  
 🔗 [GitHub](https://github.com/Chalo719/SkillSwap) | [Деплой](https://skill-swap-40-2.vercel.app/)
+
+---
+
+### Подробнее с моим опытом во frontend-разработке можно ознакомиться на [сайте-портфолио](https://chalo719.github.io/portfolio/)
